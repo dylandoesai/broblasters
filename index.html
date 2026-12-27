@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bro Blasters — Official Books, Show Channels &amp; Boys Merch</title>
   <meta name="description" content="Official hub for Bro Blasters! Join Blaze, Jax, Kai, and Gooey for full-color 3D picture books on Amazon, official video channels, and kid-tough boys merch for ages 4–8." />
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%231a6dff'/%3E%3Cstop offset='100%25' stop-color='%2300d2ff'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='18' fill='url(%23g)'/%3E%3Cpath d='M36 10L16 36h14l-2 18 20-26H34l2-18z' fill='%23ffda47'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
@@ -14,10 +15,8 @@
   <header class="site-header">
     <div class="container nav-inner">
       <a class="brand-mark" href="#top">
-        <span class="brand-badge" style="background:linear-gradient(135deg,#1a6dff 0%,#00d2ff 100%);" aria-hidden="true">
-          <svg width="21" height="21" viewBox="0 0 24 24" fill="none">
-            <path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="#ffda47"/>
-          </svg>
+        <span class="brand-badge brand-badge-img">
+          <img src="assets/brand-icon.webp" alt="Bro Blasters official logo" />
         </span>
         <span class="brand-text">
           Bro Blasters
@@ -88,26 +87,46 @@
       </div>
 
       <div class="squad-grid">
-        <div class="squad-card">
-          <div class="squad-orb" style="background:linear-gradient(135deg,#f23847,#ff7a3d);">B</div>
-          <h3>Blaze</h3>
-          <p>Fearless red-suit big brother and energetic squad leader who always looks out for his team.</p>
-        </div>
-        <div class="squad-card">
-          <div class="squad-orb" style="background:linear-gradient(135deg,#1a6dff,#00d2ff);">J</div>
-          <h3>Jax</h3>
-          <p>Skateboarding blue-suit tech whiz who builds gadgets and spots every glitch shortcut.</p>
-        </div>
-        <div class="squad-card">
-          <div class="squad-orb" style="background:linear-gradient(135deg,#ffbe26,#f59e0b);">K</div>
-          <h3>Kai</h3>
-          <p>Fast-thinking yellow-suit little brother and heart of the squad—first to jump in and help!</p>
-        </div>
-        <div class="squad-card">
-          <div class="squad-orb" style="background:linear-gradient(135deg,#8b5cf6,#ec4899);">G</div>
-          <h3>Gooey</h3>
-          <p>Bouncy galaxy-sparkle sidekick who lights up dark portals and brings nonstop giggles.</p>
-        </div>
+        <article class="squad-card squad-card-red">
+          <div class="squad-portrait">
+            <img src="assets/char-blaze.webp" alt="Blaze in his glowing red Bro Blasters light-suit with red blaster" loading="lazy" />
+          </div>
+          <div class="squad-info">
+            <span class="squad-role role-red">Squad Leader</span>
+            <h3>Blaze</h3>
+            <p>Fearless red-suit big brother and energetic squad leader who always looks out for his team.</p>
+          </div>
+        </article>
+        <article class="squad-card squad-card-blue">
+          <div class="squad-portrait">
+            <img src="assets/char-jax.webp" alt="Jax in his glowing blue Bro Blasters light-suit with cyan blaster and skateboard" loading="lazy" />
+          </div>
+          <div class="squad-info">
+            <span class="squad-role role-blue">Tech Whiz</span>
+            <h3>Jax</h3>
+            <p>Skateboarding blue-suit tech whiz who builds gadgets and spots every glitch shortcut.</p>
+          </div>
+        </article>
+        <article class="squad-card squad-card-gold">
+          <div class="squad-portrait">
+            <img src="assets/char-kai.webp" alt="Kai in his yellow cap and glowing yellow Bro Blasters light-suit with yellow blaster" loading="lazy" />
+          </div>
+          <div class="squad-info">
+            <span class="squad-role role-gold">Team Heart</span>
+            <h3>Kai</h3>
+            <p>Fast-thinking yellow-suit little brother and heart of the squad—first to jump in and help!</p>
+          </div>
+        </article>
+        <article class="squad-card squad-card-violet">
+          <div class="squad-portrait">
+            <img src="assets/char-gooey.webp" alt="Gooey the sparkly galaxy-jelly Bro Blasters sidekick" loading="lazy" />
+          </div>
+          <div class="squad-info">
+            <span class="squad-role role-violet">Sparkle Sidekick</span>
+            <h3>Gooey</h3>
+            <p>Bouncy galaxy-sparkle sidekick who lights up dark portals and brings nonstop giggles.</p>
+          </div>
+        </article>
       </div>
     </div>
   </section>
@@ -331,8 +350,8 @@
       <div class="footer-inner">
         <div class="footer-brand">
           <a class="brand-mark" href="#top">
-            <span class="brand-badge" style="background:linear-gradient(135deg,#1a6dff,#00d2ff);" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z" fill="#ffda47"/></svg>
+            <span class="brand-badge brand-badge-img">
+              <img src="assets/brand-icon.webp" alt="Bro Blasters official logo" />
             </span>
             <span class="brand-text">Bro Blasters<span>Official Series Hub</span></span>
           </a>
