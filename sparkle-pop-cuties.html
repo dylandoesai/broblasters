@@ -181,34 +181,51 @@
       <div class="section-head">
         <span class="eyebrow eyebrow-gold">Official Girls Gear</span>
         <h2>Sparkle Pop Cuties Tees &amp; Hoodies</h2>
-        <p>Contoured youth girls cuts in Pink, Pure White, and Soft Yellow—full-front tees and front-logo/back-stage hoodies.</p>
+        <p>Youth girls tees in Pink, Pure White, and Butter Yellow—plus Light Pink and White hoodies with front chest logo and back stage art.</p>
       </div>
 
       <div class="merch-grid">
-        <a class="merch-card" href="https://broblasters.printful.me" target="_blank" rel="noopener">
-          <div class="merch-media">
-            <img src="assets/merch-spc-tees.webp" alt="Sparkle Pop Cuties Girls Tees in Pink, Pure White, Soft Yellow" />
+        <article class="merch-card" data-merch-card>
+          <div class="merch-media spc-bg">
+            <a class="merch-media-link" href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-cut-t-shirt-mina-sora-lulu-gooey" target="_blank" rel="noopener">
+              <img data-merch-img src="assets/merch-spc-tees.webp" alt="Sparkle Pop Cuties Girls Tees in Pink, White, and Butter Yellow" />
+            </a>
           </div>
           <div class="merch-body">
             <div class="merch-top-row">
-              <h3>Sparkle Pop Cuties Girls-Cut Tees</h3>
+              <h3><a href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-cut-t-shirt-mina-sora-lulu-gooey" target="_blank" rel="noopener">Sparkle Pop Cuties Girls-Cut Tees</a></h3>
               <span class="merch-price pink">$22.99</span>
             </div>
-            <p>Full-front isolated art in Pink, Pure White, and Soft Yellow.</p>
+            <p>Full-front isolated art in Pink, Pure White, and Butter Yellow.</p>
+            <div class="swatch-row" role="group" aria-label="Choose Girls Tee colorway">
+              <button type="button" class="swatch-btn pink active" data-img="assets/merch-spc-tees.webp" data-alt="Sparkle Pop Cuties Girls Tees in Pink, White, and Butter Yellow">All 3 Colors</button>
+              <button type="button" class="swatch-btn pink" data-img="assets/merch-spc-tee-pink.webp" data-alt="Sparkle Pop Cuties Girls Tee in Pink"><span class="swatch" style="background:#f2a8c8"></span>Pink</button>
+              <button type="button" class="swatch-btn pink" data-img="assets/merch-spc-tee-white.webp" data-alt="Sparkle Pop Cuties Girls Tee in White"><span class="swatch" style="background:#ffffff"></span>White</button>
+              <button type="button" class="swatch-btn pink" data-img="assets/merch-spc-tee-butter.webp" data-alt="Sparkle Pop Cuties Girls Tee in Butter Yellow"><span class="swatch" style="background:#f5e48d"></span>Butter</button>
+            </div>
+            <a class="merch-shop-link pink" href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-cut-t-shirt-mina-sora-lulu-gooey" target="_blank" rel="noopener">Shop Girls Tees &rarr;</a>
           </div>
-        </a>
-        <a class="merch-card" href="https://broblasters.printful.me" target="_blank" rel="noopener">
-          <div class="merch-media">
-            <img src="assets/merch-spc-hoodies.webp" alt="Sparkle Pop Cuties Girls Hoodies in Pink, Pure White, Soft Yellow" />
+        </article>
+        <article class="merch-card" data-merch-card>
+          <div class="merch-media spc-bg">
+            <a class="merch-media-link" href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-hoodie-chest-logo-back-hero-stage-art" target="_blank" rel="noopener">
+              <img data-merch-img src="assets/merch-spc-hoodies.webp" alt="Sparkle Pop Cuties Girls Hoodies in Light Pink and White — Front and Back" />
+            </a>
           </div>
           <div class="merch-body">
             <div class="merch-top-row">
-              <h3>Sparkle Pop Cuties Girls Hoodies</h3>
-              <span class="merch-price pink">$36.99</span>
+              <h3><a href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-hoodie-chest-logo-back-hero-stage-art" target="_blank" rel="noopener">Sparkle Pop Cuties Girls Hoodies</a></h3>
+              <span class="merch-price pink">$38.99</span>
             </div>
-            <p>Front chest logo + full back stage art (no drawstrings).</p>
+            <p>Front chest logo + full back stage art in Light Pink &amp; White (no drawstrings).</p>
+            <div class="swatch-row" role="group" aria-label="Choose Girls Hoodie colorway">
+              <button type="button" class="swatch-btn pink active" data-img="assets/merch-spc-hoodies.webp" data-alt="Sparkle Pop Cuties Girls Hoodies in Light Pink and White — Front and Back">All Colors</button>
+              <button type="button" class="swatch-btn pink" data-img="assets/merch-spc-hoodie-pink.webp" data-alt="Sparkle Pop Cuties Girls Hoodie in Light Pink — Front and Back"><span class="swatch" style="background:#f4c7d6"></span>Light Pink</button>
+              <button type="button" class="swatch-btn pink" data-img="assets/merch-spc-hoodie-white.webp" data-alt="Sparkle Pop Cuties Girls Hoodie in White — Front and Back"><span class="swatch" style="background:#ffffff"></span>White</button>
+            </div>
+            <a class="merch-shop-link pink" href="https://broblasters.printful.me/product/sparkle-pop-cuties-girls-hoodie-chest-logo-back-hero-stage-art" target="_blank" rel="noopener">Shop Girls Hoodies &rarr;</a>
           </div>
-        </a>
+        </article>
       </div>
 
       <div class="merch-banner">
@@ -250,5 +267,21 @@
     </div>
   </footer>
 
+  <script>
+    document.querySelectorAll('[data-merch-card]').forEach(function(card) {
+      var img = card.querySelector('[data-merch-img]');
+      var btns = card.querySelectorAll('.swatch-btn');
+      btns.forEach(function(btn) {
+        btn.addEventListener('click', function() {
+          btns.forEach(function(b) { b.classList.remove('active'); });
+          btn.classList.add('active');
+          if (img && btn.dataset.img) {
+            img.src = btn.dataset.img;
+            if (btn.dataset.alt) img.alt = btn.dataset.alt;
+          }
+        });
+      });
+    });
+  </script>
 </body>
 </html>
